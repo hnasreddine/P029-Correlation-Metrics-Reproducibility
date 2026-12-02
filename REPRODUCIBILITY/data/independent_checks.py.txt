@@ -1,0 +1,7 @@
+SIXTH_ORDER predicted coefficient delta: 0.125 ; predicted slack t4: 0.04
+t= 0.18 delta/t6= 0.115301505071873046 slack/t4= 0.0369976347484501385
+t= 0.09 delta/t6= 0.122495997470441815 slack/t4= 0.0392213462363533015
+t= 0.045 delta/t6= 0.124368899880697465 slack/t4= 0.0398035139012677449
+t= 0.0225 delta/t6= 0.124841904046599562 slack/t4= 0.0399507634439030646
+HARMONIC 2000 triples: violations= 0 minimum absolute product defect= 8.198965982540761e-07
+QUARTIC TROTTER grid 2 spatial x 3 temporal (6 Gauss nodes/dim): violations= 0 min defect (distinct triples) 0.003544918443849472

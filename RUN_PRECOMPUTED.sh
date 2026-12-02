@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONOPTIMIZE=0 PYTHONDONTWRITEBYTECODE=1
+python tools/verify_release.py
+python tools/reproduce.py --precomputed

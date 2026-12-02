@@ -1,0 +1,10 @@
+{
+  "title": "P029: Correlation Metrics for Classical and Quantum Anharmonic Ferromagnets — Reproducibility Code and Numerical Data",
+  "upload_type": "software",
+  "description": "Python source, fixed numerical inputs, recorded numerical outputs and reproduction checks accompanying Correlation Metrics for Classical and Quantum Anharmonic Ferromagnets. Includes finite atomic counterexamples, response-ratio tests, weak-coupling cumulant checks, smooth-chain quadrature, harmonic and finite-grid quartic regressions, and reproduction of the isolated-oscillator variance and effective directional bound in Table 1. These numerical checks are not interval-certified proofs.",
+  "creators": [{"name": "Nasreddine, Hassan", "orcid": "0009-0001-0339-0978"}],
+  "keywords": ["statistical mechanics", "correlation inequalities", "anharmonic oscillators", "quantum ferromagnets", "reproducibility"],
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "BSD-3-Clause"
+}

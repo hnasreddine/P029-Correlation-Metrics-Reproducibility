@@ -1,0 +1,13 @@
+{
+  "version": "R10 Polished",
+  "title": "Correlation metrics for classical and quantum anharmonic ferromagnets",
+  "source_archive_sha256": "ff69b1a7038d25ca6b3350cc2787d5705b9a8aefb42e750ec281441206274ee3",
+  "members_sha256": {
+    "main.tex": "cf528196805043ec6f9c5c320389527e04f6eca184e1da174974b2285c73db2d",
+    "references.bib": "97f57912a5c15252f69134124afead25a43a69d00046abf017c2cad8d7024528",
+    "main.pdf": "8eefec26c7cdf6ef2d42143b3b0ef141d6d0bb04818d141a582c285e72b5ecad",
+    "supplementary/independent_checks.py": "b6401940170a2d0db4ec43cb798b81c6af90ad614ac6e1378d6324d331071071",
+    "supplementary/r9_oscillator_examples.py": "1d3b6733ab3f23589a698a2dc05d0108598be9b5133bea1939d78ba77b1337f9"
+  },
+  "note": "Hashes identify the original source archive used to extract examples; the manuscript is not distributed. The original table is retained separately. The public version uses the refined table from the crosscheck calculation; the associated submission must incorporate its last-digit correction and numerical method description."
+}

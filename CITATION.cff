@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific Zenodo archive and the associated article when using these materials."
+title: "P029: Correlation Metrics for Classical and Quantum Anharmonic Ferromagnets — Reproducibility Code and Numerical Data"
+type: software
+authors:
+  - family-names: Nasreddine
+    given-names: Hassan
+    orcid: "https://orcid.org/0009-0001-0339-0978"
+version: "1.0.0"
+license: BSD-3-Clause
+repository-code: "https://github.com/hnasreddine/P029-Correlation-Metrics-Reproducibility"

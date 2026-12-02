@@ -1,0 +1,1 @@
+The author-generated numerical outputs and input tables in this release are distributed under the BSD-3-Clause terms in LICENSE, consistently with the P030 research software release. The associated manuscript is not distributed or licensed by this software archive. Third-party dependencies retain their own licenses.
